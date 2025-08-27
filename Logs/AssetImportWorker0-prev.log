@@ -1,0 +1,421 @@
+Using pre-set license
+Built from '2021.3/staging' branch; Version is '2021.3.26f1 (a16dc32e0ff2) revision 10579395'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.22631) 64bit Professional' Language: 'en' Physical Memory: 65374 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2021.3.26f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+D:/Huy/Unity/Template/Unity Asset 1LINE one-stroke Puzzle v1.0/1LINE one-stroke Puzzle v1.0/1line
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+56991
+Successfully changed project path to: D:/Huy/Unity/Template/Unity Asset 1LINE one-stroke Puzzle v1.0/1LINE one-stroke Puzzle v1.0/1line
+D:/Huy/Unity/Template/Unity Asset 1LINE one-stroke Puzzle v1.0/1LINE one-stroke Puzzle v1.0/1line
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [52792] Host "[IP] 192.168.130.63 [Port] 0 [Flags] 2 [Guid] 1064356655 [EditorId] 1064356655 [Version] 1048832 [Id] WindowsEditor(7,DP290) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [52792] Host "[IP] 192.168.130.63 [Port] 0 [Flags] 2 [Guid] 1064356655 [EditorId] 1064356655 [Version] 1048832 [Id] WindowsEditor(7,DP290) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+Refreshing native plugins compatible for Editor in 31.14 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2021.3.26f1 (a16dc32e0ff2)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2021.3.26f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Huy/Unity/Template/Unity Asset 1LINE one-stroke Puzzle v1.0/1LINE one-stroke Puzzle v1.0/1line/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4080 (ID=0x2704)
+    Vendor:   NVIDIA
+    VRAM:     16050 MB
+    Driver:   32.0.15.6094
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2021.3.26f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2021.3.26f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2021.3.26f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56464
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2021.3.26f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2021.3.26f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003621 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 205 ms
+Refreshing native plugins compatible for Editor in 22.56 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.687 seconds
+Domain Reload Profiling:
+	ReloadAssembly (688ms)
+		BeginReloadAssembly (77ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (0ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (0ms)
+		EndReloadAssembly (539ms)
+			LoadAssemblies (77ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (89ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (18ms)
+			SetupLoadedEditorAssemblies (394ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (281ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (23ms)
+				BeforeProcessingInitializeOnLoad (1ms)
+				ProcessInitializeOnLoadAttributes (57ms)
+				ProcessInitializeOnLoadMethodAttributes (31ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (0ms)
+Platform modules already initialized, skipping
+Registering precompiled user dll's ...
+Registered in 0.002028 seconds.
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Refreshing native plugins compatible for Editor in 0.49 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.822 seconds
+Domain Reload Profiling:
+	ReloadAssembly (823ms)
+		BeginReloadAssembly (72ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (4ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (13ms)
+		EndReloadAssembly (693ms)
+			LoadAssemblies (53ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (158ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (34ms)
+			SetupLoadedEditorAssemblies (419ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (13ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (40ms)
+				ProcessInitializeOnLoadAttributes (289ms)
+				ProcessInitializeOnLoadMethodAttributes (72ms)
+				AfterProcessingInitializeOnLoad (3ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (4ms)
+Platform modules already initialized, skipping
+========================================================================
+Worker process is ready to serve import requests
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.08 seconds
+Refreshing native plugins compatible for Editor in 0.57 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2416 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 59 unused Assets / (285.5 KB). Loaded Objects now: 2865.
+Memory consumption went from 97.2 MB to 96.9 MB.
+Total: 4.768100 ms (FindLiveObjects: 0.141400 ms CreateObjectMapping: 0.048800 ms MarkObjects: 4.512200 ms  DeleteObjects: 0.064900 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 28778.242887 seconds.
+  path: Assets/OneLine/_Scripts/EM/Editor
+  artifactKey: Guid(7f7909ac512084728b05bbdce565e980) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/_Scripts/EM/Editor using Guid(7f7909ac512084728b05bbdce565e980) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd16a32427e6c61d24c4312f7029edf89') in 0.048163 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 287.533263 seconds.
+  path: Assets/OneLine/Resources/Package_3/level_35.json
+  artifactKey: Guid(88f575a85388d224fac3b954bcbaf1e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/Resources/Package_3/level_35.json using Guid(88f575a85388d224fac3b954bcbaf1e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'eaabd204d4f181c53501b60c928e07c2') in 0.026897 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 1.481193 seconds.
+  path: Assets/OneLine/Resources/Package_3/level_37.json
+  artifactKey: Guid(d3ddac2ce6c266b4dbe95081a82ded53) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/Resources/Package_3/level_37.json using Guid(d3ddac2ce6c266b4dbe95081a82ded53) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e0f528e1dd230ae802b973800e3d4fa2') in 0.001178 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.543706 seconds.
+  path: Assets/OneLine/Resources/Package_3/level_40.json
+  artifactKey: Guid(70ae4530616af1948b6d4a33a657f544) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/Resources/Package_3/level_40.json using Guid(70ae4530616af1948b6d4a33a657f544) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1fd8036f0c41e446fbc341eb185dbad3') in 1.074521 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.146742 seconds.
+  path: Assets/OneLine/Resources/Package_3/level_27.json
+  artifactKey: Guid(ce4283437828de44e8da477593558018) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/Resources/Package_3/level_27.json using Guid(ce4283437828de44e8da477593558018) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3f3a27cdd9f27a6da4a98abebf53380b') in 0.001836 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.449327 seconds.
+  path: Assets/OneLine/Resources/Package_3/level_11.json
+  artifactKey: Guid(4364cc170767dda4f98ee4ada68aa6b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/Resources/Package_3/level_11.json using Guid(4364cc170767dda4f98ee4ada68aa6b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b6efe4f9054d012cc25229977cb5517e') in 0.001613 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.500292 seconds.
+  path: Assets/OneLine/Resources/Package_3/level_10.json
+  artifactKey: Guid(165cc414fcbba4745a96a25afa6fa53f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/Resources/Package_3/level_10.json using Guid(165cc414fcbba4745a96a25afa6fa53f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b3228509791241807f534c453aa0e748') in 0.001427 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.738062 seconds.
+  path: Assets/OneLine/Resources/Package_3/level_7.json
+  artifactKey: Guid(e7a552c7a636adb42a05a8673ed23814) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/Resources/Package_3/level_7.json using Guid(e7a552c7a636adb42a05a8673ed23814) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd1b215bb3004290380012a1151f05c56') in 0.001121 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.307995 seconds.
+  path: Assets/OneLine/Resources/Package_3/level_6.json
+  artifactKey: Guid(741d8e2c9f646ba4ca4f4388d618e313) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/Resources/Package_3/level_6.json using Guid(741d8e2c9f646ba4ca4f4388d618e313) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f7b430210daca8b12775ef40e242a783') in 0.001136 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.338010 seconds.
+  path: Assets/OneLine/Resources/Package_3/level_5.json
+  artifactKey: Guid(cdd5f7bc4447e3e43ae5232a2afc1ae9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/Resources/Package_3/level_5.json using Guid(cdd5f7bc4447e3e43ae5232a2afc1ae9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2f5be577b4ae0b99b68a6d1209a54c4e') in 0.001561 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.447703 seconds.
+  path: Assets/OneLine/Resources/Package_3/level_3.json
+  artifactKey: Guid(04bb31fa51df1c748a59525fb29764e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/Resources/Package_3/level_3.json using Guid(04bb31fa51df1c748a59525fb29764e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0d90c30ce111ff151fe794213cd4e6b3') in 0.001468 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.839461 seconds.
+  path: Assets/OneLine/Resources/Package_3/level_1.json
+  artifactKey: Guid(0fff03fedffb1f44481874dcd16b4903) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/Resources/Package_3/level_1.json using Guid(0fff03fedffb1f44481874dcd16b4903) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '73a0ee2e17940ec964ca675f3056b565') in 0.001246 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 10.494708 seconds.
+  path: Assets/OneLine/Resources/Package_3/level_2.json
+  artifactKey: Guid(f1debd04198c45542af67f87f1abde2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/Resources/Package_3/level_2.json using Guid(f1debd04198c45542af67f87f1abde2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '926c2092f55637844e7c7f1abdfc6be1') in 0.001046 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.526472 seconds.
+  path: Assets/OneLine/Resources/Package_3/level_17.json
+  artifactKey: Guid(bb750b1e4aff4994bb2b5d28e4101bf6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/Resources/Package_3/level_17.json using Guid(bb750b1e4aff4994bb2b5d28e4101bf6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '03876208e0758283573fa929d03a9b32') in 0.001165 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.382357 seconds.
+  path: Assets/OneLine/Resources/Package_3/level_16.json
+  artifactKey: Guid(f3d56b4c5ffd15c4bb6106a3e1828ce6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/Resources/Package_3/level_16.json using Guid(f3d56b4c5ffd15c4bb6106a3e1828ce6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '260425f6ae98c60c8c8590a27f4d230d') in 1.333975 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/OneLine/Resources/Package_3/level_33.json
+  artifactKey: Guid(1909188febdff134a887600a88529b2f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/Resources/Package_3/level_33.json using Guid(1909188febdff134a887600a88529b2f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c81228754063defe55aacbb707c09ec3') in 0.002387 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002432 seconds.
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Refreshing native plugins compatible for Editor in 0.46 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unable to write to 'ProjectSettings\GvhProjectSettings.xml' (System.IO.IOException: Sharing violation on path D:\Huy\Unity\Template\Unity Asset 1LINE one-stroke Puzzle v1.0\1LINE one-stroke Puzzle v1.0\1line\ProjectSettings\GvhProjectSettings.xml
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <1c8569827291471e9db0dcd976e97952>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.IO.FileOptions options) [0x00000] in <1c8569827291471e9db0dcd976e97952>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare,int,System.IO.FileOptions)
+  at System.IO.StreamWriter..ctor (System.String path, System.Boolean append, System.Text.Encoding encoding, System.Int32 bufferSize) [0x00055] in <1c8569827291471e9db0dcd976e97952>:0 
+  at System.IO.StreamWriter..ctor (System.String path) [0x00008] in <1c8569827291471e9db0dcd976e97952>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.StreamWriter..ctor(string)
+  at Google.ProjectSettings.Save () [0x0006d] in <9e627f7e8bfc4169ace6205869c235cc>:0 , Project settings were not saved!
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+Google.Logger:Log (string,Google.LogLevel)
+Google.ProjectSettings:Save ()
+Google.ProjectSettings:SetBool (string,bool,Google.SettingsLocation)
+Google.ProjectSettings:SetBool (string,bool)
+Google.IOSResolver:set_VerboseLoggingEnabled (bool)
+Google.IOSResolver:.cctor ()
+System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[])
+
+Mono: successfully reloaded assembly
+- Completed reload, in  0.797 seconds
+Domain Reload Profiling:
+	ReloadAssembly (797ms)
+		BeginReloadAssembly (98ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (4ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (26ms)
+		EndReloadAssembly (645ms)
+			LoadAssemblies (61ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (115ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (30ms)
+			SetupLoadedEditorAssemblies (422ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (13ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (37ms)
+				ProcessInitializeOnLoadAttributes (293ms)
+				ProcessInitializeOnLoadMethodAttributes (74ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 1.93 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2409 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 48 unused Assets / (26.0 KB). Loaded Objects now: 2869.
+Memory consumption went from 96.5 MB to 96.4 MB.
+Total: 4.476100 ms (FindLiveObjects: 0.131600 ms CreateObjectMapping: 0.049700 ms MarkObjects: 4.271300 ms  DeleteObjects: 0.023000 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 47.436544 seconds.
+  path: Assets/OneLine/_Sprites/select level/1.png
+  artifactKey: Guid(f2a46c294af6f9148bc951631801c58b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/_Sprites/select level/1.png using Guid(f2a46c294af6f9148bc951631801c58b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b5d4032785716a85228999f60292de80') in 0.067807 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/OneLine/_Sprites/select level/lock.png
+  artifactKey: Guid(127161ccb46f6674ab548dfa05cc6e7a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/_Sprites/select level/lock.png using Guid(127161ccb46f6674ab548dfa05cc6e7a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fa5b67f38e3a698990e08ebef147752a') in 0.006603 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/OneLine/_Sprites/select level/star 1.png
+  artifactKey: Guid(a6d8257596d954e4489cfc849df4d8be) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/_Sprites/select level/star 1.png using Guid(a6d8257596d954e4489cfc849df4d8be) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b2c59aeeab706d20d4f1527aabfc8107') in 0.005905 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/OneLine/_Sprites/select level/hint.png
+  artifactKey: Guid(8ecce1e14c125ff4194071c73852775e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/_Sprites/select level/hint.png using Guid(8ecce1e14c125ff4194071c73852775e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7e6041a4e42ea61f90eca4da11172f72') in 0.006797 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.269262 seconds.
+  path: Assets/OneLine/_Sprites/play/back.png
+  artifactKey: Guid(beb4eceeff6bbb64dbea1f3136531c8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/_Sprites/play/back.png using Guid(beb4eceeff6bbb64dbea1f3136531c8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0a21e32416296635fac6b4b4d7c6d372') in 0.006789 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/OneLine/_Sprites/play/dot.png
+  artifactKey: Guid(fc45050ceba9648e78a46ffda89c67b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/_Sprites/play/dot.png using Guid(fc45050ceba9648e78a46ffda89c67b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3d5e264aa310966cd06e5d13d3930344') in 0.006868 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/OneLine/_Sprites/play/bottom tab.png
+  artifactKey: Guid(8ec869583dc160d459c084d5770fcae2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/_Sprites/play/bottom tab.png using Guid(8ec869583dc160d459c084d5770fcae2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2ccde28c8eca3dd18b5e41249ea69352') in 0.013151 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/OneLine/_Sprites/play/dot2.png
+  artifactKey: Guid(60612ccfeef466a4396134f9f3e484b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/_Sprites/play/dot2.png using Guid(60612ccfeef466a4396134f9f3e484b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6f0d4f47a005946f7f66f94e9ff9bccc') in 0.012589 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/OneLine/_Sprites/play/Red_Arrow.png
+  artifactKey: Guid(3d8467a1b65354d5a847b133b692ca71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/_Sprites/play/Red_Arrow.png using Guid(3d8467a1b65354d5a847b133b692ca71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '572eb2a7833e27fac5b4e4222e83a664') in 0.006915 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/OneLine/_Sprites/play/pause.png
+  artifactKey: Guid(5222672476cd86f479a9317d3ce893f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/_Sprites/play/pause.png using Guid(5222672476cd86f479a9317d3ce893f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '50dca04f53fa76523eeb3167cf25fbee') in 0.007088 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/OneLine/_Sprites/play/star.png
+  artifactKey: Guid(619616d49cd96ee4ab4c5fb790a943fc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/_Sprites/play/star.png using Guid(619616d49cd96ee4ab4c5fb790a943fc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a07f54124307f9cfa0ec4a8e15ce2595') in 0.006721 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 2.785865 seconds.
+  path: Assets/OneLine/_Sprites/shop/hint icon.png
+  artifactKey: Guid(7cca0304737d6ee4da1c9eb1e85bd552) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/_Sprites/shop/hint icon.png using Guid(7cca0304737d6ee4da1c9eb1e85bd552) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ea53046e68116cd70f6c98f46ffb04eb') in 0.007445 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/OneLine/_Sprites/shop/top frame.png
+  artifactKey: Guid(d23415bd47824f74a97a00f67debe7bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OneLine/_Sprites/shop/top frame.png using Guid(d23415bd47824f74a97a00f67debe7bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3fdc99171676ea6e3342ed10da8ad714') in 0.008558 seconds 
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
